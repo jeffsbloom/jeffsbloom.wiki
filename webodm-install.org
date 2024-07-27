@@ -65,23 +65,52 @@ exit
 **Install on Ubuntu / Debian**
 
 Commands to type:
+#+BEGIN_QUOTE
 $ sudo apt update
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 $ curl -fsSL https://get.docker.com -o get-docker.sh
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 $ sh get-docker.sh
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 $ sudo apt install -y git python python-pip
+#+END_QUOTE
+
 
 Install on CentOS / RHEL
 Commands to type:
+#+BEGIN_QUOTE
 $ curl -fsSL https://get.docker.com -o get-docker.sh
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 $ sh get-docker.sh
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 $ sudo yum -y install git python python-pip
+#+END_QUOTE
+
 Install on Fedora
 Commands to type:
+#+BEGIN_QUOTE
 $ curl -fsSL https://get.docker.com -o get-docker.sh
-$ sh get-docker.sh
-$ sudo dnf install git python python-pip
 
-From <https://docs.opendronemap.org/installation/> 
+#+END_QUOTE
+#+BEGIN_QUOTE
+$ sh get-docker.sh
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+$ sudo dnf install git python python-pip
+#+END_QUOTE
+
+
 
 Then open a web browser to http://localhost:8000.
 
