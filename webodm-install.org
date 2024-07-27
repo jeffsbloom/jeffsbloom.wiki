@@ -7,13 +7,17 @@ Installation
 We recommend people use docker for running ODM, whether you are on Windows, macOS or Linux.
 
 ssh osboxes@192.168.1.xx/
+
 /mnt/share/100MEDIA/100MEDIA
 
 Try purging before install:
-sudo apt-get purge openssh-server
-sudo apt-get install openssh-server
 
+
+
+#+BEGIN_QUOTE
 apt install virtualbox-guest-utils virtualbox-guest-x11
+#+END_QUOTE
+
 
 To enable HTTP on Ubuntu 22.04, you can install and configure the Apache web server:
 
