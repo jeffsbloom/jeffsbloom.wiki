@@ -4,37 +4,51 @@ OpenDroneMap
 some info taken from https://docs.opendronemap.org/installation/
 
 Installation
-We recommend people use docker for running ODM, whether you are on Windows, macOS or Linux.
-
+It is recommended to use docker for running ODM, whether you are on Windows, macOS or Linux.
+```
 ssh osboxes@192.168.1.xx/
-
 /mnt/share/100MEDIA/100MEDIA
+```
 
 Try purging before install:
 
 
-
-#+BEGIN_QUOTE
+```
 apt install virtualbox-guest-utils virtualbox-guest-x11
-#+END_QUOTE
-
+```
 
 To enable HTTP on Ubuntu 22.04, you can install and configure the Apache web server:
 
-Update the package indexes: sudo apt update
-Install Apache: sudo apt install apache2
-Restart the system
-Start the Apache service: sudo systemctl start apache2
-Set Apache to start at boot: sudo systemctl enable apache2
-Check the status of the Apache service: service apache2 status
+Update the package indexes:
+ 
+`sudo apt update`
 
-We need to create a non-root user with sudo privileges. This ensures a higher level of security and safety rather than logging in as root user all the time, which is potentially dangerous.
+Install Apache:
+ 
+`sudo apt install apache2`
+
+Restart the system
+
+Start the Apache service:
+
+ `sudo systemctl start apache2`
+
+Set Apache to start at boot: 
+
+`sudo systemctl enable apache2`
+
+Check the status of the Apache service:
+
+ `service apache2 status`
+
+Create a non-root user with sudo privileges. This is safer than logging in as root, which is potentially dangerous.
 create a new user:
 
-adduser jdoe
+`adduser jdoe`
+
 answer the following questions and set a new password. Hit ENTER key to bypass un-needed values:
-	• New Password – [mynewpassword]
-	• Confirm Password – [mynewpassword]
+	• New Password – [newpassword]
+	• Confirm Password – [newpassword]
 	• Full Name
 	• Room Number
 	• Work Phone
@@ -43,7 +57,8 @@ answer the following questions and set a new password. Hit ENTER key to bypass u
 	• Is the information correct? – Y
 
 The new user needs sudo privileges to run root commands:
-usermod -aG sudo jdoe
+
+`usermod -aG sudo jdoe`
 
 Run root commands as your user prefaced by sudo,  local account PW is required.
 
@@ -51,6 +66,7 @@ Run root commands as your user prefaced by sudo,  local account PW is required.
 ``sudo systemctl enable apache2``
 ``service apache2 status``
 
+```
 ifconfig
 ip addr
 adduser jdoe
@@ -60,7 +76,7 @@ ufw allow OpenSSH
 ufw enable
 ufw status
 exit
-
+```
 
 **Install on Ubuntu / Debian**
 
