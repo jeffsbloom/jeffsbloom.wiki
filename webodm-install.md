@@ -3,15 +3,14 @@ OpenDroneMap
 
 some info taken from https://docs.opendronemap.org/installation/
 
-Installation
+Installation: 
+
 It is recommended to use docker for running ODM, whether you are on Windows, macOS or Linux.
 ```
 ssh osboxes@192.168.1.xx/
 /mnt/share/100MEDIA/100MEDIA
 ```
-
 Try purging before install:
-
 
 ```
 apt install virtualbox-guest-utils virtualbox-guest-x11
@@ -46,7 +45,7 @@ create a new user:
 
 `adduser jdoe`
 
-answer the following questions and set a new password. Hit ENTER key to bypass un-needed values:
+Answer the following questions and set a new password. Hit ENTER key to bypass un-needed values:
 	• New Password – [newpassword]
 	• Confirm Password – [newpassword]
 	• Full Name
