@@ -45,7 +45,10 @@ create a new user:
 
 `adduser jdoe`
 
-Answer the following questions and set a new password. Hit ENTER key to bypass un-needed values:
+Answer the following questions and set a new password.
+ 
+Hit ENTER key to bypass un-needed values:
+
 	• New Password – [newpassword]
 	• Confirm Password – [newpassword]
 	• Full Name
