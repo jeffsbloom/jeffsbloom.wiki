@@ -49,14 +49,7 @@ Answer the following questions and set a new password.
  
 Hit ENTER key to bypass un-needed values:
 
-	• New Password – [newpassword]
-	• Confirm Password – [newpassword]
-	• Full Name
-	• Room Number
-	• Work Phone
-	• Home Phone
-	• Other
-	• Is the information correct? – Y
+	
 
 The new user needs sudo privileges to run root commands:
 
